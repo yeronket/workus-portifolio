@@ -1,0 +1,25 @@
+# Files to ignore during Render deployment
+
+# Local development files
+.env.local
+.env.development
+
+# Documentation (optional - remove if you want these deployed)
+*.md
+!README.md
+
+# Local database (will be created on Render)
+server/database.sqlite
+server/backups/
+
+# Development tools
+.vscode/
+.idea/
+
+# Git files
+.git/
+.gitignore
+
+# Scripts
+start.sh
+stop.sh

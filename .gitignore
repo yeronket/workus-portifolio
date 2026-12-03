@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+Client/node_modules/
+server/node_modules/
+
+# Build outputs
+dist/
+Client/dist/
+build/
+
+# Environment variables (IMPORTANT - keep secrets local)
+.env
+.env.*
+Client/.env
+Client/.env.*
+server/.env
+server/.env.*
+!*.env.example
+
+# Database files
+server/database.sqlite
+server/backups/*.sqlite
+*.db
+
+# Logs
+*.log
+npm-debug.log*
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+.cache/
+
+# Railway (removed - using Render now)
+railway.toml
+.railway/

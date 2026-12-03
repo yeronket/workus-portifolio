@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+server/node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Environment variables (IMPORTANT - keep secrets local)
+.env
+.env.*
+server/.env
+server/.env.*
+
+# Database files
+server/database.sqlite
+server/*.db
+*.sqlite
+*.db
+
+# Logs
+*.log
+npm-debug.log*
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+.cache/
