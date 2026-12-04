@@ -29,8 +29,7 @@ app.get('/', (req, res) => {
       health: '/health',
       contact: '/api/contact',
       messages: '/api/messages',
-      projects: '/api/projects',
-      github: '/api/github/repos'
+      projects: '/api/projects'
     }
   });
 });

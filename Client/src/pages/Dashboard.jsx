@@ -5,7 +5,6 @@ import {
   FiLogOut, FiEdit, FiTrash2, FiPlus, FiEye, FiBarChart2,
   FiTrendingUp, FiMessageSquare, FiX, FiSave, FiStar, FiMenu
 } from 'react-icons/fi';
-import GitHubImport from '../components/GitHubImport';
 
 const API_BASE = import.meta.env.VITE_API_URL || '';
 
@@ -398,16 +397,6 @@ const Dashboard = () => {
           {/* Projects Tab */}
           {activeTab === 'projects' && (
             <div className="space-y-6">
-              {/* GitHub Import Section */}
-              <GitHubImport onImportComplete={fetchDashboardData} />
-
-              {/* Divider */}
-              <div className="flex items-center gap-4 my-8">
-                <div className="flex-1 h-px bg-white/10"></div>
-                <span className="text-gray-500 text-sm font-bold">OR ADD MANUALLY</span>
-                <div className="flex-1 h-px bg-white/10"></div>
-              </div>
-
               <div className="flex justify-between items-center">
                 <h3 className="text-xl font-black">Manage Projects</h3>
                 <button
