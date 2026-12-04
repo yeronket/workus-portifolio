@@ -6,11 +6,11 @@ services:
     env: node
     region: oregon
     plan: free
-    buildCommand: npm install --prefix server
-    startCommand: npm start --prefix server
+    buildCommand: cd server && npm install && npm rebuild sqlite3
+    startCommand: cd server && npm start
     envVars:
       - key: NODE_VERSION
-        value: 18.17.0
+        value: 20
       - key: DB_TYPE
         value: sqlite
       - key: PORT
