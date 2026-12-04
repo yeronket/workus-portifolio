@@ -6,7 +6,7 @@ services:
     env: node
     region: oregon
     plan: free
-    buildCommand: cd server && npm install && npm rebuild sqlite3
+    buildCommand: cd server && rm -rf node_modules && npm install && npm rebuild sqlite3
     startCommand: cd server && npm start
     envVars:
       - key: NODE_VERSION
