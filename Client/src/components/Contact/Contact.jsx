@@ -22,7 +22,8 @@ const Contact = () => {
     setStatus('loading');
     setErrorMessage('');
     try {
-      const response = await fetch('/api/contact', {
+      const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3001';
+      const response = await fetch(`${API_URL}/api/contact`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData),
@@ -38,7 +39,7 @@ const Contact = () => {
       }
     } catch (error) {
       setStatus('error');
-      setErrorMessage('Network error. Please make sure the backend server is running (port 3001).');
+      setErrorMessage('Failed to send message. Please try again or email me directly.');
       console.error('Error:', error);
     }
   };
