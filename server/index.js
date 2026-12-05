@@ -458,7 +458,18 @@ app.delete('/api/projects/:id', async (req, res) => {
   }
 });
 
-app.listen(PORT, () => {
+// Import seed function
+const { seedProjects } = require('./seed-on-startup');
+
+// Start server and seed database if empty
+app.listen(PORT, async () => {
   console.log(`Server is running on http://localhost:${PORT}`);
   console.log(`Using database: ${DB_TYPE.toUpperCase()}`);
+  
+  // Seed projects on startup if database is empty
+  try {
+    await seedProjects();
+  } catch (error) {
+    console.error('Error during database seeding:', error);
+  }
 });
